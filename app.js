@@ -502,6 +502,69 @@ console.log(lrg - sml);
 
 
 
+// 33. Given an array [0, -1, -5, 6, 8, -3], count how many negative numbers are in the array.
+const negativeNumArr = [0, -1, -5, 6, 8, -3];
+let count = 0;
+for (let i = 0; i < negativeNumArr.length; i++) {
+if (negativeNumArr[i] < 0) {
+  count++
+}    
+}
+console.log(count);
+////////////////////////////////////DONE
+////////////////////////////////////DONE
+
+
+// 34. Loop through an array of numbers and create a new array that only contains odd numbers.
+
+const arrayOfNumbers = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]
+let oddArr = []
+for (let i = 0; i < arrayOfNumbers.length; i++) {
+  
+  if (arrayOfNumbers[i] % 2 === 1) {
+    oddArr.push(arrayOfNumbers[i])    
+  }
+}
+console.log(oddArr);
+////////////////////////////////////DONE
+////////////////////////////////////DONE
+
+
+
+// 35. Use a loop to remove all zeroes from an array [0, 1, 0, 3, 0, 5] and store the non-zero elements in a new array.
+const zeroArr = [0, 1, 0, 3, 0, 5]
+const withoutZero = []
+for (let i = 0; i < zeroArr.length; i++) {
+
+  if (zeroArr[i] > 0) {
+    withoutZero.push(zeroArr[i])   
+  }
+}
+console.log(withoutZero);
+////////////////////////////////////DONE
+////////////////////////////////////DONE
+
+
+// 36. Given an array [1, 2, 3, 4, 5, 6], use a loop to swap the first and last elements.
+const swapArr=[1, 2, 3, 4, 5, 6]
+for (let i = 0; i < swapArr.length; i++) {
+  
+  
+}
+////////////////////////////////////Not DONE
+////////////////////////////////////Not DONE
+
+
+// 37. Write a loop that checks whether all numbers in an array [2, 4, 6, 8] are even.
+
+
+
+// 38. Create a loop that counts how many numbers in [5, 10, 15, 20, 25] are greater than or equal to the average of the array.
+
+
+// 39. Given an array [2, 2, 2, 2, 2], use a loop to check whether all elements are equal.
+
+
 
 
 //    else if(large > SecondLarge )
